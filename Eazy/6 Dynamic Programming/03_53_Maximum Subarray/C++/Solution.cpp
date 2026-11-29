@@ -44,3 +44,11 @@ Input:
 Output:
 0
 */
+
+/*
+ending = std::max(nums[i], ending + nums[i]);
+Vế phải đọc ending cũ để thử nối đoạn. Sau phép gán, ending là tổng tốt nhất của đoạn kết thúc tại ô hiện tại.
+best = std::max(best, ending);
+So kỷ lục cũ với đoạn tốt nhất vừa tính. Dòng này dùng ending mới, nên đứng sau dòng trên.
+
+*/
