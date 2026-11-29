@@ -3,6 +3,7 @@
 
 int solution(std::vector<int>& nums) {
     int write = 1;
+    // dùng statuc_Cast<int> để đổi kiểu num.size() sang int để so sánh cùng kiểu với read
     for (int read = 1; read < static_cast<int>(nums.size()); ++read) {
         if (nums[read] != nums[write - 1]) {
             nums[write] = nums[read];
@@ -55,3 +56,8 @@ Output:
 1
 -2
 */
+
+
+// nếu có bài tương tự yêu cầu xóa mọi số bằng val
+// đổi read và write bắt đầu bằng 0
+// num[read] != val thì giữ

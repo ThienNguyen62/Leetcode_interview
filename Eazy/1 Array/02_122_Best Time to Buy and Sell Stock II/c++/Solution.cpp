@@ -2,11 +2,11 @@
 #include <vector>
 
 int solution(const std::vector<int>& prices) {
-    int profit = 0;
+    int profit = 0; // biến giữ tổng lợi nhuận
     for (std::size_t day = 1; day < prices.size(); ++day) {
         int increase = prices[day] - prices[day - 1];
         if (increase > 0) {
-            profit += increase;
+            profit += increase; // tăng thì lợi nhuận tăng
         }
     }
     return profit;
@@ -43,3 +43,10 @@ Input:
 Output:
 0
 */
+
+/*
+một số kiến thức sử dụng trong bài
+vector
+tham chiếu const & cho phép hàm đọc vector gốc mà không sao chéo, const ngăn hàm sửa giá qua prices
+về thuật toán đây là tham lam
+size_t là kiểu số nguyên không dấu, để day cùng kiểu với prices.size()*/

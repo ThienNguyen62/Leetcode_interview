@@ -35,3 +35,14 @@ Input:
 Output:
 1836311903
 */
+
+
+/*
+bài toán dp này dùng bottom-up hay tabulation để tối ưu bộ nhớ
+nếu viết theo kiểu khác thì như này
+dp[0] =1
+dp[1]= 1
+for (int i=2;i<=n;i++)
+{
+dp[i]=dp[i-2]+dp[i-1]
+}*/
