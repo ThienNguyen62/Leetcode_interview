@@ -3,13 +3,13 @@
 #include <vector>
 
 int solution(const std::vector<int>& nums) {
-    int lowest = nums[0];
-    int best = 0;
+    int lowest = nums[0]; // lấy giá ngày đầu làm giá mua ban đâu
+    int best = 0;  // lãi
     for (int i = 1; i < static_cast<int>(nums.size()); ++i) {
-        best = std::max(best, nums[i] - lowest);
-        lowest = std::min(lowest, nums[i]);
+        best = std::max(best, nums[i] - lowest); // giá bán hôm nay trừ giá mua thấp nhất trước hôm nay
+        lowest = std::min(lowest, nums[i]);  // đưa giá hôm nay vào giá danh sách giá mua có thể dùng cho những ngày sau
     }
-    return best;
+    return best;  // trả về lợi nhuận cao nhất
 }
 
 int main() {
