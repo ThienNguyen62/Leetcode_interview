@@ -53,3 +53,21 @@ Input:
 Output:
 4 4 -7
 */
+
+
+/*
+ví dụ
+nums = [8, 2, 6, 1, 3]
+k = 2
+
+Kết quả = [1, 3, 8, 2, 6]
+tư duy chia mảng thành 2 phần
+A = [8,2,6]
+B =[1,3]
+ban đầu A+B
+kết quả mong muốn là B+A
+thay vì dịch phần tử ta thực hiện 3 lần đảo ngược
+ban đầu A +b
+ĐẢO TOÀN BỘ B^r + A ^r
+đảo riêng 2 đoạn (b^r)^r +(a^r)^r = b +a
+*/
