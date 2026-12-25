@@ -9,3 +9,5 @@ Ví dụ `8 → 3 → 6 → 2`, cần xóa 3. Ghi 6 vào ô đang chứa 3, rồ
 Nhập `n target`, sau đó nhập n giá trị. Chương trình tìm node có giá trị target, gọi hàm và in danh sách còn lại.
 
 Lời giải chính có trong [C++](C++/Solution.cpp), [Java](java/Solution.java) và [Python](python/Solution.py). Chưa xác minh được thứ hạng bình chọn trên LeetCode. [Doocs](https://leetcode.doocs.org/en/lc/237/)
+
+

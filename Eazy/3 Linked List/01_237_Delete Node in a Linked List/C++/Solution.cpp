@@ -1,17 +1,18 @@
 #include <iostream>
 #include <vector>
-
+// định nghĩa cấu trúc một node
 struct ListNode {
     int value = 0;
     ListNode* next = nullptr;
 };
-
+// xóa node trong danh sách liên kết
 void solution(ListNode* node) {
+    // ghi đè node kế tiếp vào node hiện tại
     ListNode* successor = node->next;
     node->value = successor->value;
     node->next = successor->next;
 }
-
+// nhập giá trị và nối nút
 void readList(std::vector<ListNode>& nodes) {
     for (std::size_t i = 0; i < nodes.size(); ++i) {
         std::cin >> nodes[i].value;
@@ -41,10 +42,12 @@ int main() {
     ListNode* head = nodes.empty() ? nullptr : &nodes.front();
 
     ListNode* targetNode = head;
-    while (targetNode->value != target) {
+    while (targetNode && targetNode->value != target) {
         targetNode = targetNode->next;
     }
+    if (targetNode != nullptr &&targetNode->next != nullptr) {
     solution(targetNode);
+    }
     printList(head);
 }
 
@@ -66,4 +69,25 @@ Input:
 1 5 10 0
 Output:
 1 5 0
+
+giải thích code
+struct ListNode {
+    int value = 0;
+    ListNode* next = nullptr;
+};
+
+mỗi node có hai thành thành là value và next
+int value =0 lưu giá trị của node
+ListNOde *next = nullptr lưu địa chỉ của node kể tiếp
+lưu địa chỉ không phải giá trị node kế tiếp
+
+ListNode node là một đối tượng node
+ListNOde *node là một con trỏ lưu địa chỉ node
+&nodes[i] là lấy địa chỉ đối tượng thử i
+nodes[i].value là truy cập thuộc tính qua đối tượng
+node->value là truy cập thuộc tính qua con trỏ
+node = node->next là di chuyển con trỏ tới node kế tiếp
+vector<ListNode>& là truyền vector bằng tham chiếu
+const ListNOde* là con trỏ hẳng
+
 */
